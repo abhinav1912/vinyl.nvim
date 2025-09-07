@@ -5,7 +5,7 @@ function M.toggle()
     local height = 8
 
     local opts = {
-        relative = "win",
+        relative = "editor",
         col = vim.o.columns - width,
         row = 1,
         width = width,
